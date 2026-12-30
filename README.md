@@ -1,84 +1,87 @@
-# analise-vendas-bicicletas-powerbi
-Projeto de análise de dados de vendas de uma empresa de bicicletas, utilizando Power BI, DAX e Power Query para tratamento, modelagem e visualização de indicadores comerciais. Com o objetivo de explorar o desempenho comercial de uma empresa do segmento de bicicletas, identificar padrões de faturamento e avaliar indicadores de vendas por período, categoria, produto e vendedor.
+# 📊 Análise de Vendas de Bicicletas | Power BI
 
-# Sobre o projeto:
+## Sobre o projeto
 
-Este projeto consiste no desenvolvimento de um dashboard interativo de análise de vendas, utilizando uma base de dados disponibilizada em contexto educacional. O trabalho contempla as etapas de exploração, tratamento e modelagem dos dados, construção de indicadores com DAX e desenvolvimento de visualizações para apoiar a análise de desempenho comercial.
+Este projeto tem como objetivo analisar o desempenho comercial de uma empresa do segmento de bicicletas, utilizando ferramentas de Business Intelligence para transformar dados de vendas em informações relevantes para a tomada de decisão.
 
-# Objetivos:
+O desenvolvimento contempla exploração, tratamento e modelagem dos dados, criação de indicadores com DAX e construção de um dashboard interativo no Power BI.
 
-- Analisar a evolução do faturamento ao longo do tempo.
+## 🎯 Objetivos
+
+- Analisar a evolução do faturamento.
 - Identificar as categorias com maior participação na receita.
 - Avaliar o desempenho dos produtos.
-- Comparar o desempenho comercial dos vendedores.
-- Desenvolver indicadores que facilitem a interpretação dos resultados.
+- Comparar o desempenho dos vendedores.
+- Desenvolver indicadores de desempenho comercial.
 
-# Ferramentas utilizadas:
+## 🛠️ Ferramentas utilizadas
 
-- Microsoft Excel: disponibilização e exploração inicial da base.
--  Power Query: tratamento e preparação dos dados.
--  Power BI: modelagem, análise e desenvolvimento do dashboard.
--  DAX: criação de medidas e indicadores.
--  Figma: planejamento e prototipagem visual do projeto.
--  Chat GPT: Uso da IA como auxiliar durantes as consultas e revisão do projeto.    
--  GitHub: documentação e publicação do portfólio.
-  
-# Estrutura do projeto:
+- Microsoft Excel
+- Power Query
+- Power BI
+- DAX
+- Figma
+- GitHub
+- Chat GPT
 
-O dashboard está organizado nas seguintes páginas:
+## 📁 Estrutura do projeto
 
+- `dashboard/`: arquivo do relatório Power BI.
+- `images/`: capturas das páginas do dashboard.
+- `README.md`: apresentação do projeto.
 
-- Home: Visão geral do desempenho comercial
-- Bikes: Análise de vendas e desempenho dos produtos
-- Serviços: Indicadores da categoria de serviços
-- Componentes: Análise da categoria de componentes
-  
-Indicadores analisados:
--  Faturamento bruto.
--  Unidades vendidas.
--  Preço médio unitário.
--  Faturamento por categoria.
--  Faturamento por produto.
--  Faturamento por vendedor.
--  Crescimento do faturamento.
--  Evolução temporal das vendas.
+## 📈 Indicadores analisados
 
-# Metodologia
+- Faturamento bruto.
+- Unidades vendidas.
+- Preço médio unitário.
+- Faturamento por categoria.
+- Faturamento por produto.
+- Faturamento por vendedor.
+- Crescimento do faturamento.
+- Evolução mensal das vendas.
 
-O desenvolvimento foi dividido em quatro etapas principais:
+## 🔎 Metodologia
 
-1. Exploração e tratamento dos dados
+1. Exploração e compreensão da base de dados.
+2. Tratamento e padronização das informações com Power Query.
+3. Modelagem dos dados e criação da tabela calendário.
+4. Desenvolvimento de medidas e indicadores com DAX.
+5. Construção de dashboards interativos.
 
-Análise da estrutura da base, identificação dos campos disponíveis, padronização dos nomes das colunas, revisão dos tipos de dados e investigação de inconsistências.
+## 📊 Dashboard
 
-2. Modelagem dos dados
+### Visão geral
 
-Organização das informações para permitir análises por período, categoria, produto e vendedor, incluindo a criação de uma tabela calendário.
+![Dashboard Home](dashboard-home.png)
 
-3. Construção dos indicadores
+### Análise de bicicletas
 
-Desenvolvimento de medidas DAX para calcular faturamento, quantidade vendida, preço médio e indicadores comparativos.
+![Dashboard Bikes](dashboard-bikes.png)
 
-4. Desenvolvimento do dashboard
+### Análise de serviços
 
-Criação de páginas interativas, cartões de indicadores, gráficos e filtros para facilitar a exploração dos resultados.
+![Dashboard Serviços](dashboard-Serviços.png)
 
-# Observações sobre os dados
+### Análise de componentes
 
-  Os resultados e as análises estão condicionados à estrutura e à qualidade da base disponibilizada. Inconsistências identificadas durante a exploração são investigadas e documentadas, evitando interpretações que não sejam sustentadas pelos dados.
-   Este projeto representa uma oportunidade de aplicar conhecimentos de análise de dados em um estudo de caso comercial, desenvolvendo habilidades em:
-Tratamento e organização de dados.
-Modelagem de dados.
+![Dashboard Componentes](dashboard-Componentes.png)
 
-Linguagem DAX:
-Construção de indicadores de desempenho.
-Visualização de dados.
-Comunicação de resultados por meio de dashboards.
+### Análise de Cargos
 
-# Status do projeto
+![Dashboard Cargos](dashboard-Cargos.png)
+
+## 📚 Aprendizados
+
+O projeto possibilitou desenvolver conhecimentos práticos em tratamento de dados, modelagem, linguagem DAX, construção de indicadores e visualização de informações para análise comercial.
+
+## 📌 Status
+
 Em desenvolvimento.
 
-Autor: 
+## 👤 Autor
+
 Matheus Amorim de Sousa
 
 Projeto desenvolvido para fins educacionais e de portfólio profissional.
+
